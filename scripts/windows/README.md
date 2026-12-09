@@ -18,7 +18,7 @@
 | `-Target`    | `all`（或具体示例名，如 `Bubble`、`Clock`）       |
 | `-BuildType` | `Debug`                                           |
 | `-BuildDir`  | `build`                                           |
-| `-QtDir`     | `C:\Qt\6.12.0\msvc2022_64`                        |
+| `-QtDir`     | `C:\Qt\6.12.1\msvc2022_64`                        |
 | `-AppArgs`   | 空，仅 `run` 使用                                 |
 
 产物在 `binaries/cmake/x64/bin/<config>/`：各示例的可执行文件（如 `Bubble.exe`、`Clock.exe`）。

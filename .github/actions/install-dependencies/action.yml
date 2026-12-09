@@ -10,7 +10,7 @@ inputs:
   qt_ver:
     description: "Qt version to install"
     required: false
-    default: "6.12.0"
+    default: "6.12.1"
     type: string
 
 runs:
